@@ -1,7 +1,7 @@
 # PERFIL
 Oi, eu me chamo Thiago, faço faculdade de engenharia de software pelo IESB, sempre dando o meu melhor para aprender e viver coisas novas.
 
--Linguagens: HTML, CSS, JS, PHP, PYTHON
+- Linguagens: HTML, CSS, JS, PHP, PYTHON
 
 - Ferramentas: Pycharm. XAAMP, VsCode,
   
